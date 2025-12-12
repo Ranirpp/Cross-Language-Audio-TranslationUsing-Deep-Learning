@@ -1,0 +1,15 @@
+streamlit
+yt-dlp
+ffmpeg-python
+pydub
+blis==0.7.11
+whisperx
+pyannote.audio
+torch
+googletrans==4.0.0rc1
+TTS>=0.22.0
+faster-whisper
+imageio-ffmpeg
+
+transformers
+librosa
